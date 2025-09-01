@@ -1,0 +1,17 @@
+using System;
+
+namespace BibliotecaApp.Models
+{
+    public class Livro
+    {
+        public string Titulo { get; set; }
+        public string Autor { get; set; }
+        public int AnoPublicacao { get; set; }
+        public bool Disponivel { get; set; } = true;
+
+        public void Exibir()
+        {
+            Console.WriteLine($"Título: {Titulo}, Autor: {Autor}, Ano: {AnoPublicacao}, Disponível: {Disponivel}");
+        }
+    }
+}

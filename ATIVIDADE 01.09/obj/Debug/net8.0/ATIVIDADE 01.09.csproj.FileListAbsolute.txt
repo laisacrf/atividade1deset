@@ -1,0 +1,14 @@
+C:\Users\430465624\Documents\ATIVIDADE 01.09\bin\Debug\net8.0\ATIVIDADE 01.09.exe
+C:\Users\430465624\Documents\ATIVIDADE 01.09\bin\Debug\net8.0\ATIVIDADE 01.09.deps.json
+C:\Users\430465624\Documents\ATIVIDADE 01.09\bin\Debug\net8.0\ATIVIDADE 01.09.runtimeconfig.json
+C:\Users\430465624\Documents\ATIVIDADE 01.09\bin\Debug\net8.0\ATIVIDADE 01.09.dll
+C:\Users\430465624\Documents\ATIVIDADE 01.09\bin\Debug\net8.0\ATIVIDADE 01.09.pdb
+C:\Users\430465624\Documents\ATIVIDADE 01.09\obj\Debug\net8.0\ATIVIDADE 01.09.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\430465624\Documents\ATIVIDADE 01.09\obj\Debug\net8.0\ATIVIDADE 01.09.AssemblyInfoInputs.cache
+C:\Users\430465624\Documents\ATIVIDADE 01.09\obj\Debug\net8.0\ATIVIDADE 01.09.AssemblyInfo.cs
+C:\Users\430465624\Documents\ATIVIDADE 01.09\obj\Debug\net8.0\ATIVIDADE 01.09.csproj.CoreCompileInputs.cache
+C:\Users\430465624\Documents\ATIVIDADE 01.09\obj\Debug\net8.0\ATIVIDADE 01.09.dll
+C:\Users\430465624\Documents\ATIVIDADE 01.09\obj\Debug\net8.0\refint\ATIVIDADE 01.09.dll
+C:\Users\430465624\Documents\ATIVIDADE 01.09\obj\Debug\net8.0\ATIVIDADE 01.09.pdb
+C:\Users\430465624\Documents\ATIVIDADE 01.09\obj\Debug\net8.0\ATIVIDADE 01.09.genruntimeconfig.cache
+C:\Users\430465624\Documents\ATIVIDADE 01.09\obj\Debug\net8.0\ref\ATIVIDADE 01.09.dll
